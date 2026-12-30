@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roy & Raka — 3D Animation Studio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">BROWSER-BASED 3D WORKSPACE</p>
+      <h1>Roy &amp; Raka <span>Animation Studio</span></h1>
+    </div>
+    <div class="status"><i></i> Prototype berjalan</div>
+  </header>
+
+  <main>
+    <section class="stage-panel">
+      <div class="stage-heading">
+        <div><strong>Scene Preview</strong><small>Format video 9:16</small></div>
+        <span class="pill">THREE.JS</span>
+      </div>
+      <div class="stage-wrap">
+        <div id="stage" aria-label="Pratinjau animasi 3D"></div>
+      </div>
+      <div class="transport">
+        <button id="playBtn" class="primary">▶ Putar</button>
+        <button id="resetBtn">↺ Ulangi</button>
+        <button id="recordBtn">● Rekam 10 detik</button>
+      </div>
+      <p id="message" class="message">Scene siap. Tekan Putar untuk melihat animasi contoh.</p>
+    </section>
+
+    <aside class="controls">
+      <section class="card">
+        <h2>Kontrol adegan</h2>
+        <label for="zoom">Zoom kamera <output id="zoomValue">1.0×</output></label>
+        <input id="zoom" type="range" min="0.8" max="1.5" step="0.05" value="1">
+        <label for="panic">Intensitas panik Raka <output id="panicValue">60%</output></label>
+        <input id="panic" type="range" min="0" max="100" value="60">
+        <label for="speed">Kecepatan gerakan <output id="speedValue">1.0×</output></label>
+        <input id="speed" type="range" min="0.5" max="2" step="0.1" value="1">
+      </section>
+
+      <section class="card">
+        <h2>Objek dalam scene</h2>
+        <ul class="object-list">
+          <li><span class="dot room"></span> Ruangan</li>
+          <li><span class="dot table"></span> Meja</li>
+          <li><span class="dot phone"></span> Ponsel</li>
+          <li><span class="dot roy"></span> Roy — placeholder</li>
+          <li><span class="dot raka"></span> Raka — placeholder</li>
+        </ul>
+      </section>
+
+      <section class="card note">
+        <h2>Tahap berikutnya</h2>
+        <p>Ganti model sementara dengan karakter Roy dan Raka yang konsisten, lalu tambahkan timeline shot, ekspresi, VO, subtitle, dan efek suara.</p>
+      </section>
+    </aside>
+  </main>
+  <footer>Roy &amp; Raka Studio • Starter prototype • Gratis dan berjalan di browser</footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

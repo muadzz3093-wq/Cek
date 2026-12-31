@@ -164,15 +164,15 @@ function setExpression(character, type) {
   const p = presets[type] || presets.neutral;
   eyes.forEach(({ eye, dot }) => {
     eye.scale.y = p.eyeH / 0.14;
-    eye.position.y = 2.72 + p.eyeY;
-    dot.position.y = 2.715 + p.eyeY;
+    eye.position.y = 0.15 + p.eyeY;
+    dot.position.y = 0.145 + p.eyeY;
   });
   brows.forEach((b, i) => {
-    b.position.y = 2.88 + p.browY;
+    b.position.y = 0.31 + p.browY;
     b.rotation.z = i === 0 ? p.browRot : -p.browRot;
   });
   mouth.scale.set(p.mouthW / 0.19, p.mouthH / 0.035, 1);
-  mouth.position.y = 2.51 + p.mouthY;
+  mouth.position.y = -0.06 + p.mouthY;
 }
 setExpression(roy, 'neutral');
 setExpression(raka, 'surprised');
